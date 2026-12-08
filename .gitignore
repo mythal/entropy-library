@@ -1,0 +1,18 @@
+# Obsidian local workspace, installed plugins, and trash
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/plugins/
+/.trash/
+
+# OS metadata
+.DS_Store
+.AppleDouble
+._*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
